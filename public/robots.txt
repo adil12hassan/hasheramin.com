@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hasheramin5-cyber.github.io/Hasher/sitemap.xml
